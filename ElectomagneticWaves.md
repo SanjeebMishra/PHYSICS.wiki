@@ -2,5 +2,10 @@ Welcome to the PHYSICS wiki!
 
 [What is EMWave and how heat emits EMwaves Youtube](https://www.youtube.com/watch?v=gfPqNOBBhpg&t=1s)
 
-<img width="494" height="233" alt="image" src="https://github.com/user-attachments/assets/70e881e4-e39c-448b-8967-9bdb9a3cdeab" />/
+<img width="494" height="233" alt="image" src="https://github.com/user-attachments/assets/70e881e4-e39c-448b-8967-9bdb9a3cdeab" />\
 https://byjus.com/physics/maxwells-equations/
+\
+\
+\
+[Concept of Wave impedance](https://www.youtube.com/watch?v=86eU7TKTr5U)
+
