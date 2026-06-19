@@ -8,4 +8,6 @@ https://byjus.com/physics/maxwells-equations/
 \
 \
 [Concept of Wave impedance](https://www.youtube.com/watch?v=86eU7TKTr5U)
-
+\
+\
+[Polarization and how wigling charges give rise to EM Waves](https://www.youtube.com/watch?v=aXRTczANuIs)
