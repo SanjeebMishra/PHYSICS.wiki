@@ -1,0 +1,1 @@
+[Nobody Explained the Schrödinger Equation Like THIS!](https://www.youtube.com/watch?v=X-q2eZVhff8)
